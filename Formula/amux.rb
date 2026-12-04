@@ -1,26 +1,26 @@
 class Amux < Formula
   desc "Restore Amp tmux workspaces from a simple TSV config"
   homepage "https://github.com/zainfathoni/amux"
-  version "0.7.11"
+  version "0.7.12"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/zainfathoni/amux/releases/download/v0.7.11/amux-v0.7.11-darwin-arm64.tar.gz"
-      sha256 "6547734fb2d3a3c91cb3551f41d20c869937ad65d81c658e8e5622aa434b48fd"
+      url "https://github.com/zainfathoni/amux/releases/download/v0.7.12/amux-v0.7.12-darwin-arm64.tar.gz"
+      sha256 "69c6a8844f19ef5f0a6fb3f343e97a01ea4e316e93e5fc80700ff8a8271b1c1b"
     else
-      url "https://github.com/zainfathoni/amux/releases/download/v0.7.11/amux-v0.7.11-darwin-amd64.tar.gz"
-      sha256 "ff576c0d7b8a072c058a82326447d7a0b7432244b68d68d2125d669225e574ca"
+      url "https://github.com/zainfathoni/amux/releases/download/v0.7.12/amux-v0.7.12-darwin-amd64.tar.gz"
+      sha256 "5dec250540e2f24fb9eae129b8fa9b24b881c25a72158fe3830a3aca01f41e1a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/zainfathoni/amux/releases/download/v0.7.11/amux-v0.7.11-linux-arm64.tar.gz"
-      sha256 "52ace7fb6247aab8d01cfbb98501e2f6147775df380480d5be2cb96c3b04adc4"
+      url "https://github.com/zainfathoni/amux/releases/download/v0.7.12/amux-v0.7.12-linux-arm64.tar.gz"
+      sha256 "0bc6d8ccfaec956fd3b86eccc5d98205cd0a8358fd39a307c017c17dfe7a41eb"
     else
-      url "https://github.com/zainfathoni/amux/releases/download/v0.7.11/amux-v0.7.11-linux-amd64.tar.gz"
-      sha256 "b3c2118ede724ffaf41824e619d1fee983fb5a2d114ddee67e65595a22b3eeef"
+      url "https://github.com/zainfathoni/amux/releases/download/v0.7.12/amux-v0.7.12-linux-amd64.tar.gz"
+      sha256 "decaae089ad793418a5c24b11fd3f4fc8dbb437e22c9768a4204b12805a834ab"
     end
   end
 
